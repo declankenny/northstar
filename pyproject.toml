@@ -4,7 +4,7 @@ version = "0.7.0"
 description = "Self-hosted tracker of household net worth over time."
 requires-python = ">=3.15"
 dependencies = [
-    "fastapi==0.162.5",
+    "fastapi==0.165.0",
     "uvicorn==0.54.0",
     # Checks the signature and claims of the identity provider's ID token (OpenID Connect sign-in). It is what Authlib
     # itself uses for this now, and it is maintained: Authlib's own authlib.jose is deprecated in favour of it.
@@ -16,10 +16,10 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest==9.2.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     # Reads CLDR for scripts/generate_locales.py and the test that the migrated locales match it. Development only: the
     # application and its image never read CLDR.
-    "babel==2.18.0",
+    "babel==2.19.0",
     # The IANA zone database for the tests that use a zone name. Windows has none of its own, and the image has
     # /usr/share/zoneinfo, so the application never needs this package. Development only.
     "tzdata==2026.6",
